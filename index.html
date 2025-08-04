@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookshelf Apps</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+   <header class="head_bar">
+        <h1 class="head_bar__title">Bookshelf Apps</h1>
+        <p class="head_bar__desc">Aplikasi Web Pengelolaan Data</p>
+   </header>
+<main>
+    <section class="input_section">
+        <div class="judul_tabel">
+            <h2>Masukkan Buku Baru</h2>
+        </div>
+        <div class="isi_tabel">
+            <form id="inputBook">
+                <div class="input">
+                    <label for="inputBookTitle">Judul</label>
+                    <input id="inputBookTitle" type="text" required>
+                </div>
+                <div class="input">
+                    <label for="inputBookAuthor">Penulis</label>
+                    <input id="inputBookAuthor" type="text" required>
+                </div>
+                <div class="input">
+                    <label for="inputBookYear">Tahun</label>
+                    <input id="inputBookYear" type="number" required>
+                </div>
+                <div class="input_inline">
+                    <input id="inputBookIsComplete" type="checkbox">
+                    <label for="inputBookIsComplete">Selesai Dibaca</label>
+                </div>
+                <button id="bookSubmit" type="submit">Kirim</button>
+            </form>
+        </div>
+    </section>
+    <section class="search_section">
+        <div class="judul_tabel">
+            <h2>Cari Buku</h2>
+        </div>
+        <div class="isi_tabel">
+            <p>Kata Kunci</p>
+            <form id="searchBook">
+                <input id="searchBookTitle" type="text">
+                <button id="searchSubmit" type="submit">Cari</button>
+            </form>
+        </div>
+    </section>
+    <section class="book_shelf">
+        <div class="judul_tabel">
+            <h2>Belum Selesai Dibaca</h2>
+        </div>
+        <div class="isi_tabel">
+            <div id="incompleteBookshelfList" class="book_list">
+            </div>
+        </div>
+    </section>
+    <section class="book_shelf">
+        <div class="judul_tabel">
+            <h2>Selesai Dibaca</h2>
+        </div>
+        <div class="action">
+        <div class="isi_tabel">
+            <div id="completeBookshelfList" class="book_list">
+            </div>
+        </div>
+    </div>
+    </section>
+</main>
+<script src="js/main.js"></script>
+</body>
+</html>
